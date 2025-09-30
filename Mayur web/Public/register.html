@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<!-- Coding By CodingNepal - www.codingnepalweb.com -->
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayur Palace</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <form action="register.php" method="post">
+            <h2>Registration</h2>
+            <div class="input-field">
+                <input type="text" name="fname" required>
+                <label>Enter your First Name</label>
+            </div>
+            <div class="input-field">
+                <input type="text" name="lname" required>
+                <label>Enter your Last Name</label>
+            </div>
+            <div class="input-field">
+                <input type="email" name="email" required>
+                <label>Enter your email</label>
+            </div>
+            <div class="input-field">
+                <input type="password" name="password" required>
+                <label>Enter your Password</label>
+            </div>
+            <div class="input-field">
+                <select name="user_role" id="role" required>
+                    <option value="" disabled selected hidden>Choose...</option>
+                    <option value="Admin" name="user_role">Admin</option>
+                    <option value="Seller" name="user_role">Seller</option>
+                    <option value="Customer" name="user_role">Customer</option>
+                </select>
+                <label for="role">Choose Role</label>
+            </div>
+
+
+            <button type="submit" name="submit">Register</button>
+            <div class="register">
+                <p>Already have an account? <a href="login.html">Login</a></p>
+            </div>
+        </form>
+    </div>
+</body>
+
+</html>
